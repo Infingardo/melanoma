@@ -262,7 +262,7 @@ Su shave, punch o incisionale: simmetria e circoscrizione non sono valutabili, v
 
 ## 📚 Bibliografia
 
-1. **Bastian BC** (2014). The Molecular Pathology of Melanoma. *Annu Rev Pathol* 9:239-271. PMID: **24460190**
+1. **Bastian BC** (2014). The Molecular Pathology of Melanoma. *Annu Rev Pathol* 9:239-271. PMID: **24460190**. [DOI](https://doi.org/10.1146/annurev-pathol-012513-104658) · testo completo gratuito su [PMC4831647](https://pmc.ncbi.nlm.nih.gov/articles/PMC4831647/)
 
 2. **Massi G, LeBoit PE** (2014). *Histological Diagnosis of Nevi and Melanoma* (2nd ed.). Springer. ISBN: 978-3-642-37310-7
 
